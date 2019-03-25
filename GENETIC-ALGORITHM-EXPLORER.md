@@ -1,4 +1,4 @@
-**GENETIC ALGORITHM EXPLORER** _BY KULAWY_
+**Solving TTP using genetic Algorithm**
 
 ![Clear Screen](https://i.ibb.co/4pq7Xgt/main.jpg )
 
